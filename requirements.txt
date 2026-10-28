@@ -1,0 +1,22 @@
+# Core runtime: Python 3.11+
+python-dotenv>=1.0.0
+
+# Optional voice
+SpeechRecognition>=3.10.0
+PyAudio>=0.2.14
+pyttsx3>=2.90
+
+# Windows control and clipboard paste (Arabic text)
+pyautogui>=0.9.54
+pyperclip>=1.9.0
+Pillow>=10.0.0
+
+# Camera, gestures, screen capture
+opencv-python>=4.9.0
+mediapipe>=0.10.0
+mss>=9.0.0
+numpy>=1.26.0
+
+# Audio recording (optional)
+sounddevice>=0.5.0
+soundfile>=0.12.1

@@ -1,0 +1,3 @@
+Project: Khaled AI Desktop Agent
+Project owner/credit: المهندس خالد سلمان
+This project integrates third-party libraries and optional external AI providers; their licenses and terms remain applicable. It does not claim ownership of any base AI model.
